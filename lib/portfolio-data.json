@@ -1,0 +1,370 @@
+{
+  "photographer": {
+    "name": "Lucas Martins",
+    "tagline": "Editorial & Cinematographic Photography",
+    "instagram": "@lucasmartinsfoto",
+    "location": "Rivera, Uruguay",
+    "whatsapp": "+598XXXXXXXXX"
+  },
+  "categories": [
+    {
+      "id": "bodas",
+      "name": "Bodas",
+      "description": "Momentos inolvidables de tu día especial"
+    },
+    {
+      "id": "deportes",
+      "name": "Deportes",
+      "description": "Acción, energía y pasión en movimiento"
+    },
+    {
+      "id": "fiestas",
+      "name": "Fiestas y Cumpleaños",
+      "description": "Celebraciones llenas de vida"
+    },
+    {
+      "id": "comercial",
+      "name": "Comercial y Marcas",
+      "description": "Fotografía corporativa y publicitaria"
+    },
+    {
+      "id": "producto",
+      "name": "Fotografía de Producto",
+      "description": "Destacando los detalles de tu marca"
+    },
+    {
+      "id": "prensa",
+      "name": "Prensa y Personalidades",
+      "description": "Reportaje y cobertura de eventos"
+    }
+  ],
+  "works": [
+    {
+      "slug": "bodas",
+      "title": "Bodas",
+      "category": "bodas",
+      "description": "Galería general de bodas — momentos emotivos y detalles especiales",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/bodas/boda-1.jpg",
+          "alt": "Novia con ramo"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/bodas/boda-2.jpg",
+          "alt": "Ceremonia"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/bodas/boda-3.jpg",
+          "alt": "Detalles decorativos"
+        },
+        {
+          "id": 4,
+          "src": "/portfolio/bodas/boda-4.jpg",
+          "alt": "Primera danza"
+        }
+      ]
+    },
+    {
+      "slug": "karate",
+      "title": "Karate",
+      "category": "deportes",
+      "description": "Capturando la intensidad del karate en competencia",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/karate/karate-1.jpg",
+          "alt": "Patada de karate"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/karate/karate-2.jpg",
+          "alt": "Combate"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/karate/karate-3.jpg",
+          "alt": "Atleta en acción"
+        }
+      ]
+    },
+    {
+      "slug": "ballet",
+      "title": "Ballet",
+      "category": "deportes",
+      "description": "Gracia, elegancia y movimiento en el arte del ballet",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/ballet/Nena.jpg",
+          "alt": "Bailarina en pointe"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/ballet/ballet-2.jpg",
+          "alt": "Salto de ballet"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/ballet/ballet-3.jpg",
+          "alt": "Presentación en escena"
+        }
+      ]
+    },
+    {
+      "slug": "motocross",
+      "title": "Motocross",
+      "category": "deportes",
+      "description": "Adrenalina y velocidad sobre dos ruedas",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/motocross/motocross-1.jpg",
+          "alt": "Salto en motocross"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/motocross/motocross-2.jpg",
+          "alt": "Curva cerrada"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/motocross/motocross-3.jpg",
+          "alt": "Polvo en la pista"
+        }
+      ]
+    },
+    {
+      "slug": "rugby",
+      "title": "Rugby",
+      "category": "deportes",
+      "description": "La pasión del rugby en cada jugada",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/rugby/rugby-1.jpg",
+          "alt": "Tackle en rugby"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/rugby/rugby-2.jpg",
+          "alt": "Pase de rugby"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/rugby/rugby-3.jpg",
+          "alt": "Celebración de try"
+        }
+      ]
+    },
+    {
+      "slug": "basketball",
+      "title": "Basketball",
+      "category": "deportes",
+      "description": "Movimiento rápido y precisión en la cancha",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/basketball/basketball-1.jpg",
+          "alt": "Volcada de basketball"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/basketball/basketball-2.jpg",
+          "alt": "Tiro de tres puntos"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/basketball/basketball-3.jpg",
+          "alt": "Defensa intensa"
+        }
+      ]
+    },
+    {
+      "slug": "cumpleanos-infantiles",
+      "title": "Cumpleaños Infantiles",
+      "category": "fiestas",
+      "description": "La alegría y espontaneidad de los niños celebrando",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/cumpleanos-infantiles/cumple-inf-1.jpg",
+          "alt": "Niños jugando"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/cumpleanos-infantiles/cumple-inf-2.jpg",
+          "alt": "Torta de cumpleaños"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/cumpleanos-infantiles/cumple-inf-3.jpg",
+          "alt": "Momento de felicidad"
+        }
+      ]
+    },
+    {
+      "slug": "quince",
+      "title": "Quince Años",
+      "category": "fiestas",
+      "description": "Celebrando el paso a la madurez con elegancia",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/quince/quince-1.jpg",
+          "alt": "Quinceañera en vestido de gala"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/quince/quince-2.jpg",
+          "alt": "Primer baile"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/quince/quince-3.jpg",
+          "alt": "Fiesta animada"
+        }
+      ]
+    },
+    {
+      "slug": "cumpleanos-adultos",
+      "title": "Cumpleaños Adultos",
+      "category": "fiestas",
+      "description": "Celebraciones sofisticadas y momentos compartidos",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/cumpleanos-adultos/cumple-adult-1.jpg",
+          "alt": "Brindis festivo"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/cumpleanos-adultos/cumple-adult-2.jpg",
+          "alt": "Momento especial"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/cumpleanos-adultos/cumple-adult-3.jpg",
+          "alt": "Celebración grupal"
+        }
+      ]
+    },
+    {
+      "slug": "honda",
+      "title": "Honda",
+      "category": "comercial",
+      "description": "Campaña fotografía corporativa",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/honda/honda-1.jpg",
+          "alt": "Motos Honda"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/honda/honda-2.jpg",
+          "alt": "Producto en acción"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/honda/honda-3.jpg",
+          "alt": "Detalle técnico"
+        }
+      ]
+    },
+    {
+      "slug": "optica",
+      "title": "Óptica",
+      "category": "comercial",
+      "description": "Fotografía publicitaria para óptica",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/optica/optica-1.jpg",
+          "alt": "Anteojos de moda"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/optica/optica-2.jpg",
+          "alt": "Colecciones"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/optica/optica-3.jpg",
+          "alt": "Detalle de lentes"
+        }
+      ]
+    },
+    {
+      "slug": "carnaval",
+      "title": "Carnaval",
+      "category": "comercial",
+      "description": "Colorido y energía del carnaval",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/carnaval/carnaval-1.jpg",
+          "alt": "Comparsa en acción"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/carnaval/carnaval-2.jpg",
+          "alt": "Bailarines de carnaval"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/carnaval/carnaval-3.jpg",
+          "alt": "Disfraz elaborado"
+        }
+      ]
+    },
+    {
+      "slug": "producto-cafeteria",
+      "title": "Fotografía de Producto — Cafetería",
+      "category": "producto",
+      "description": "Fotografía de producto para cafetería artesanal",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/producto-cafeteria/cafe-1.jpg",
+          "alt": "Taza de café latte"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/producto-cafeteria/cafe-2.jpg",
+          "alt": "Detalles de café"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/producto-cafeteria/cafe-3.jpg",
+          "alt": "Espacio de café"
+        }
+      ]
+    },
+    {
+      "slug": "ronald-araujo",
+      "title": "Ronald Araújo",
+      "category": "prensa",
+      "description": "Cobertura de personalidad pública",
+      "images": [
+        {
+          "id": 1,
+          "src": "/portfolio/ronald-araujo/ronald-1.jpg",
+          "alt": "Retrato profesional"
+        },
+        {
+          "id": 2,
+          "src": "/portfolio/ronald-araujo/ronald-2.jpg",
+          "alt": "Evento"
+        },
+        {
+          "id": 3,
+          "src": "/portfolio/ronald-araujo/ronald-3.jpg",
+          "alt": "Cobertura de prensa"
+        }
+      ]
+    }
+  ]
+}

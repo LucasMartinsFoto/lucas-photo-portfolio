@@ -1,0 +1,118 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.backgroundImage {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 10, 0.8) 0%,
+    rgba(10, 10, 10, 0.7) 100%
+  );
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--color-paper);
+  max-width: 800px;
+  padding: 0 var(--spacing-lg);
+  animation: fadeInUp 800ms ease 200ms both;
+}
+
+.title {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.tagline {
+  font-size: clamp(1.1rem, 3vw, 1.75rem);
+  font-family: var(--font-body);
+  font-weight: 400;
+  margin-bottom: var(--spacing-md);
+  color: rgba(245, 241, 235, 0.95);
+  letter-spacing: 0.05em;
+}
+
+.location {
+  font-size: 1rem;
+  color: rgba(245, 241, 235, 0.8);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.cta {
+  display: inline-block;
+  background-color: var(--color-text);
+  color: var(--color-navy);
+  padding: var(--spacing-md) var(--spacing-2xl);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-decoration: none;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  border: 2px solid var(--color-text);
+}
+
+.cta:hover {
+  background-color: var(--color-wine);
+  color: var(--color-navy);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(232, 180, 255, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 80vh;
+  }
+
+  .title {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .tagline {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .cta {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: 0.95rem;
+  }
+}
