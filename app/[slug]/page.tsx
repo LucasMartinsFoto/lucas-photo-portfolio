@@ -1,6 +1,5 @@
 import { getWorkBySlug, getCategoryById, getAllSlugs, getPhotographer } from "@/lib/portfolio";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import WorkPageClient from "@/components/WorkPageClient";
 import type { Metadata } from "next";
 
